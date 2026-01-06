@@ -1,0 +1,293 @@
+.ballet {
+  font-family: "Ballet", cursive;
+  font-weight: 400;
+}
+
+.bodoni {
+  font-family: "Bodoni Moda", serif;
+  font-weight: 600;
+}
+
+.intro-tema1 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.intro-tema1-inner {
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-tema1-h1 {
+  margin: 0 0 30px;
+  line-height: 1.1;
+  color: #4f0c28;
+}
+
+.intro-tema1-h1 .ballet {
+  font-size: 72px;
+}
+
+.intro-tema1-h1 .bodoni {
+  font-size: 56px;
+}
+
+.intro-tema1-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 16px;
+}
+
+.what-did-we-do {
+  background-color: #4f0c28;
+  color: #ffffff;
+  padding: 90px 20px;
+}
+
+.what-did-we-do-inner {
+  max-width: 900px;
+  margin-left: 80px;
+  margin-right: 20px;
+  text-align: left;
+}
+
+.what-did-we-do-h1 {
+  margin: 0 0 28px;
+  line-height: 1.2;
+  color: #fdf7f7;
+}
+
+.what-did-we-do-h1 .ballet {
+  font-family: "Ballet", cursive;
+  font-size: 64px;
+  font-weight: 400;
+  margin: 0 6px;
+}
+
+.what-did-we-do-h1 .bodoni {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.what-did-we-do-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.første-opgave {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.første-opgave-inner {
+  max-width: 1100px;
+  margin-left: 60px;
+  margin-right: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.første-opgave-tekst {
+  max-width: 520px;
+}
+
+.første-opgave-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  color: #4f0c28;
+  margin: 0 0 24px;
+}
+
+.første-opgave-tekst p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 16px;
+}
+
+.første-opgave-img {
+  width: 900px;
+  max-width: 100%;
+  height: auto;
+}
+
+.figma {
+  background-color: #4f0c28;
+  padding: 90px 20px;
+}
+
+.figma-inner {
+  max-width: 1100px;
+  margin-left: 60px;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.figma-tekst {
+  max-width: 520px;
+}
+
+.figma-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  color: #ffffff;
+  margin: 0 0 24px;
+}
+
+.figma-tekst p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #ffffff;
+}
+
+.figma-img {
+  width: 520px;
+  height: auto;
+  box-shadow: 0px 4px 41px 18px #c5d2f8;
+}
+
+.lært-tema1 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.lært-tema1-inner {
+  max-width: 60ch;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.lært-tema1-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  color: #4f0c28;
+  margin: 0 0 32px;
+}
+
+.lært-tema1 p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 16px;
+}
+
+.enough-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 40px;
+
+  border-radius: 999px;
+  border: 2px solid #4f0c28;
+  background-color: transparent;
+
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 18px;
+  color: #4f0c28;
+  text-decoration: none;
+}
+
+.lært-tema1 .tema-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 50px;
+
+  border-radius: 999px;
+  border: 2px solid #4f0c28;
+  background-color: #c7d4ff;
+
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #4f0c28;
+  text-decoration: none;
+}
+
+@media (max-width: 800px) {
+  .intro-tema1 {
+    padding: 60px 20px 70px;
+  }
+
+  .intro-tema1-h1 .ballet {
+    font-size: 52px;
+  }
+
+  .intro-tema1-h1 .bodoni {
+    font-size: 40px;
+  }
+
+  .intro-tema1-inner p {
+    font-size: 18px;
+  }
+
+  .what-did-we-do-inner {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .what-did-we-do-h1 .ballet {
+    font-size: 48px;
+  }
+
+  .what-did-we-do-h1 .bodoni {
+    font-size: 32px;
+  }
+
+  .what-did-we-do-inner p {
+    font-size: 18px;
+  }
+
+  .første-opgave-inner {
+    flex-direction: column;
+    margin-left: 20px;
+  }
+
+  .første-opgave-img {
+    width: 80%;
+  }
+
+  .første-opgave-tekst p {
+    font-size: 18px;
+  }
+
+  .figma-inner {
+    flex-direction: column;
+    margin-left: 20px;
+  }
+
+  .figma-img {
+    width: 85%;
+  }
+
+  .figma-tekst p {
+    font-size: 18px;
+  }
+
+  .lært-tema1 {
+    padding: 60px 20px 70px;
+  }
+
+  .lært-tema1-heading {
+    font-size: 32px;
+  }
+
+  .lært-tema1 p {
+    font-size: 18px;
+  }
+
+  .lært-tema1 .tema-btn {
+    padding: 10px 36px;
+    font-size: 18px;
+  }
+}

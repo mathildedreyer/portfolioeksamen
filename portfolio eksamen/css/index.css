@@ -1,0 +1,181 @@
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero {
+  background: #dee6ff;
+  padding: 20px;
+}
+
+.hero-text {
+  text-align: center;
+  padding: 20px 0 30px;
+}
+
+.hero-text p {
+  font-family: "Bodoni 72", Didot, serif;
+  color: #4f0c28;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero-text .arrow {
+  width: 30px;
+  height: auto;
+  display: inline-block;
+}
+
+.mixed-text {
+  text-align: center;
+  color: #4f0c28;
+}
+
+.mixed-text .ballet {
+  font-family: "Ballet", cursive;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.mixed-text .bodoni {
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.velkommen {
+  background-color: #dee6ff;
+  padding: 60px 20px;
+}
+
+.velkommen-tekst {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ballet-heading {
+  font-family: "Ballet", cursive;
+  color: #4f0c28;
+  font-size: 48px;
+  margin: 0;
+  line-height: 0.9;
+}
+
+.bodoni-heading-to {
+  font-family: "Bodoni 72", Didot, serif;
+  font-weight: 700;
+  color: #4f0c28;
+  margin: 0;
+  margin-top: 4px;
+  margin-bottom: 24px;
+}
+
+.velkommen {
+  background-color: #dee6ff;
+  padding: 60px 20px;
+}
+
+.velkommen-tekst {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.velkommen-tekst p {
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  color: #4f0c28;
+}
+
+.foldvidere {
+  background-color: #dee6ff;
+  padding: 60px 20px;
+}
+
+.foldvidere-tekst {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.foldvidere-tekst .bodoni-heading-to {
+  font-family: "Bodoni 72", Didot, serif;
+  font-weight: 700;
+  color: #4f0c28;
+  margin: 0;
+  font-size: 40px;
+}
+
+.foldvidere-undertekst {
+  font-family: "Bodoni 72", Didot, serif;
+  color: #4f0c28;
+  font-size: 20px;
+  margin-top: 6px;
+}
+
+.accordion-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.accordion {
+  border-bottom: 2px solid #4f0c28;
+  padding: 10px 0 16px;
+}
+
+.accordion-header {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 22px;
+  color: #4f0c28;
+  cursor: pointer;
+}
+
+.accordion-plus {
+  font-size: 28px;
+}
+
+.accordion-content {
+  display: none;
+  margin-top: 12px;
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4f0c28;
+}
+
+.accordion.open .accordion-content {
+  display: block;
+}
+
+.accordion-btn {
+  border-radius: 12px;
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: 1px solid #4f0c28;
+  color: #4f0c28;
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.accordion-btn:hover {
+  background-color: #4f0c28;
+  color: #fff;
+}
+
+.accordion.open .accordion-plus {
+  transform: rotate(45deg);
+}

@@ -1,0 +1,309 @@
+.ballet {
+  font-family: "Ballet", cursive;
+  font-weight: 400;
+}
+
+.bodoni {
+  font-family: "Bodoni Moda", serif;
+  font-weight: 600;
+}
+
+.mellemrubrik {
+  background-color: #4f0c28;
+  height: 60px;
+}
+
+.intro-tema2 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.intro-tema2-inner {
+  max-width: 70ch;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-tema2-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 3rem;
+  line-height: 1.1;
+  color: #4f0c28;
+  margin: 0 0 40px;
+}
+
+.intro-tema2-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 20px;
+}
+
+.formål-tema2 {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+  color: #ffffff;
+}
+
+.formål-tema2-inner {
+  max-width: 1100px;
+  text-align: left;
+}
+
+.formål-tema2-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  margin: 0 0 32px;
+}
+
+.formål-tema2-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 60px;
+}
+
+.formål-col {
+  max-width: 35ch;
+}
+
+.formål-col p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.tema2-læring {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+  color: #4f0c28;
+}
+
+.tema2-læring-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.læring-col {
+  max-width: 40ch;
+}
+
+.læring-col h2 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 38px;
+  margin-bottom: 24px;
+}
+
+.læring-col p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.tema2-opgave {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+}
+
+.tema2-opgave-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tema2-opgave-inner img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.link-tema1-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 46px;
+
+  border-radius: 999px;
+  border: 2px solid #c7d4ff;
+  background-color: transparent;
+
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #c7d4ff;
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.link-tema1-btn:hover {
+  background-color: #c7d4ff;
+  color: #4f0c28;
+}
+
+.lært-tema-2 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.lært-tema-2-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.lært-tema-2-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-style: italic;
+  color: #4f0c28;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.lært-tema-2-columns {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 80px;
+  justify-content: center;
+}
+
+.lært-tema-2-col {
+  max-width: 40ch;
+}
+
+.lært-tema-2-col p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin: 0 0 16px;
+}
+
+.lært-tema-2-col:nth-child(3) {
+  grid-column: 2;
+  margin-top: 8px;
+}
+
+.mere-nysgerrig {
+  background-color: #4f0c28;
+  padding: 90px 20px 100px;
+  text-align: center;
+}
+
+.mere-nysgerrig-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 38px;
+  font-style: italic;
+  color: #ffffff;
+  margin: 0 0 30px;
+}
+
+.mere-btn {
+  display: inline-block;
+  padding: 12px 46px;
+
+  border-radius: 999px;
+  border: 2px solid #c7d4ff;
+  background-color: transparent;
+
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #ffffff;
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.mere-btn:hover {
+  background-color: #c7d4ff;
+  color: #4f0c28;
+}
+
+@media (max-width: 800px) {
+  .mellemrubrik {
+    height: 50px;
+  }
+
+  .intro-tema2 {
+    padding: 60px 20px 70px;
+  }
+
+  .intro-tema2-h1 {
+    font-size: 2.3rem;
+    margin-bottom: 30px;
+  }
+
+  .intro-tema2-inner p {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .formål-tema2 {
+    padding: 60px 20px 70px;
+  }
+
+  .formål-tema2-heading {
+    font-size: 32px;
+  }
+
+  .formål-tema2-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .formål-col {
+    max-width: 100%;
+  }
+
+  .formål-col p {
+    font-size: 18px;
+  }
+
+  .tema2-læring-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .læring-col {
+    max-width: 100%;
+  }
+
+  .læring-col p {
+    font-size: 18px;
+  }
+
+  .lært-tema-2 {
+    padding: 60px 20px 70px;
+  }
+
+  .lært-tema-2-heading {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+  .lært-tema-2-columns {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .lært-tema-2-col:nth-child(1),
+  .lært-tema-2-col:nth-child(2),
+  .lært-tema-2-col:nth-child(3) {
+    max-width: 100%;
+  }
+
+  .lært-tema-2-col p {
+    font-size: 18px;
+  }
+
+  .lært-tema-2-col:nth-child(3) {
+    grid-column: auto;
+  }
+}

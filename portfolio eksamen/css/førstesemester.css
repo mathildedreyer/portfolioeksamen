@@ -1,0 +1,107 @@
+main {
+  background-color: #dee6ff;
+}
+
+.semester {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.semester-inner {
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.semester-heading {
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 48px;
+  color: #4f0c28;
+  margin: 0 0 30px;
+  line-height: 1.2;
+}
+
+.semester-inner p {
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 16px;
+}
+
+.tema-liste {
+  background-color: #4f0c28;
+}
+
+.tema-blok {
+  padding-bottom: 60px;
+}
+
+.tema-heading-wrap {
+  background-color: #dee6ff;
+  padding: 20px;
+  text-align: center;
+}
+
+.tema-heading {
+  margin: 0;
+  font-family: "Bodoni 72", Didot, serif;
+  font-size: 26px;
+  color: #4f0c28;
+}
+
+.tema-folder-wrap {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.tema-link {
+  display: inline-block;
+}
+
+.tema-folder {
+  width: 300px;
+  max-width: 80%;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.15s ease-out;
+}
+
+.tema-link:hover .tema-folder {
+  transform: translateY(-4px);
+}
+
+.tema-link:hover .tema-folder {
+  transform: translateY(-4px);
+  transition: transform 0.15s ease-out;
+}
+
+@media (max-width: 800px) {
+  .semester {
+    padding: 60px 20px 70px;
+  }
+
+  .semester-heading {
+    font-size: 36px;
+  }
+
+  .semester-inner p {
+    font-size: 18px;
+  }
+
+  .tema-heading {
+    font-size: 20px;
+  }
+
+  .tema-folder {
+    width: 140px;
+  }
+
+  .tema-blok {
+    padding-bottom: 40px;
+  }
+
+  .tema-folder {
+    width: 180px;
+  }
+}

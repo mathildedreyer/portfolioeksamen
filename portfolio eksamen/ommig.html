@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om mig</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/ommig.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Ballet&display=swap"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="img/logo.svg" alt="Mit logo" />
+        </a>
+
+        <button class="menu-btn">☰</button>
+
+        <nav class="main-menu">
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="ommig.html">Om mig</a></li>
+            <li><a href="førstesemester.html">Første semester</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="mellemrubrik"></section>
+      <section class="meet-mathilde">
+        <div class="meet-inner">
+          <div class="meet-text">
+            <h1 class="meet-h1">
+              <span class="ballet">M</span><span class="bodoni">ød </span>
+              <span class="ballet">M</span><span class="bodoni">athilde</span>
+            </h1>
+
+            <p class="meet-p">
+              Født og opvokset på solskinsøen Bornholm – nu bosat i København,
+              hvor der pludselig er lidt flere fristelser end hav og klipper.
+            </p>
+          </div>
+
+          <img src="img/ommig.png" alt="Portræt af mig" class="meet-img" />
+        </div>
+      </section>
+
+      <section class="creative-at-heart">
+        <div class="creative-inner">
+          <h2 class="creative-heading">Kreativ af hjertet</h2>
+
+          <p>
+            Jeg er kreativ helt ud i fingerspidserne - mine idéer bliver hurtigt
+            til store projekter.
+          </p>
+
+          <p>
+            Men jeg er også ekstremt utålmodig (“kan vi være færdige
+            nu?”-typen), så nogle projekter stopper indimellem før målstregen.
+          </p>
+
+          <p>
+            Det lærte jeg især under min renovering i min nye andelslejlighed og
+            nu også på uddannelsen.
+          </p>
+        </div>
+      </section>
+
+      <section class="why-multimedie">
+        <div class="why-inner">
+          <h1 class="why-heading">Hvorfor MultimedieDesign?</h1>
+
+          <p>
+            Jeg har valgt Multimediedesign, fordi jeg har opdaget, hvor fedt det
+            kan være at sidde helt presset foran skærmen – fuldstændig i tvivl
+            om, hvad jeg egentlig taster…
+          </p>
+
+          <p>
+            Men så alligevel ende med et design, der ser overraskende godt ud…
+            eller det mener jeg i hvert fald selv.
+          </p>
+
+          <p>Kaos først. Kreativitet bagefter.</p>
+
+          <p>Det fungerer sommetider ik?</p>
+
+          <img src="img/cv2.svg" alt="" />
+        </div>
+      </section>
+      <section class="if-you-ask-my-friends">
+        <div class="if-inner">
+          <h1 class="if-heading">
+            <span class="bodoni">Hørt fra en ven</span>
+          </h1>
+
+          <p>Mine venner beskriver mig ofte som:</p>
+          <p>
+            glad, fjollet og ekstremt udadvendt – nogle gange mener de, at det
+            næsten er pinligt.
+          </p>
+          <p>Jeg kalder det charme.</p>
+        </div>
+      </section>
+
+      <section class="enough">
+        <div class="enough-inner">
+          <h1 class="enough-heading">Nok om mig - lad os se projekter</h1>
+
+          <p>Okay - ikke mere om mig…</p>
+          <p>Nu skal du se, hvad jeg faktisk har lavet.</p>
+          <p>
+            Spoiler: der er både design, udvikling og et par “hvordan gør man
+            lige det her?” øjeblikke.
+          </p>
+
+          <a href="førstesemester.html" class="enough-btn">Projekter</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <h1 class="footer-heading">Tak for at læse med!</h1>
+        <p>M: madr0003@stud.ek.dk</p>
+        <p>T: 60 38 34 48</p>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.querySelector(".menu-btn");
+      const menu = document.querySelector(".main-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("open");
+      });
+    </script>
+  </body>
+</html>

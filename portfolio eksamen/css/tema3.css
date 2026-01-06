@@ -1,0 +1,390 @@
+.intro-tema3 {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+}
+
+.intro-tema3-inner {
+  max-width: 75ch;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-tema3-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 3rem;
+  line-height: 1.1;
+  color: #ffffff;
+  margin: 0 0 40px;
+}
+
+.intro-tema3-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.formål-tema-3 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.formål-tema-3-inner {
+  max-width: 70ch;
+  text-align: left;
+}
+
+.formål-tema-3-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 38px;
+  font-style: italic;
+  color: #4f0c28;
+  margin: 0 0 28px;
+}
+
+.formål-tema-3-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 16px;
+}
+
+.tema3-opgave {
+  background-color: #4f0c28;
+  padding: 80px 20px 100px;
+  text-align: center;
+}
+
+.tema3-opgave-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tema3-opgave-inner img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 30px;
+}
+
+.link-tema3-btn {
+  display: inline-block;
+  padding: 12px 46px;
+
+  border-radius: 999px;
+  border: 2px solid #c7d4ff;
+  background-color: transparent;
+
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #c7d4ff;
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.link-tema3-btn:hover {
+  background-color: #c7d4ff;
+  color: #4f0c28;
+}
+
+.emnesite-tema-3 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.emnesite-tema-3-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.emnesite-tema-3-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-style: italic;
+  color: #4f0c28;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.emnesite-tema-3-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.emne-tema-3-col p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin: 0;
+  max-width: 45ch;
+}
+
+.hvordan {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+}
+
+.hvordan-tema-3-inner {
+  max-width: 1100px;
+  text-align: left;
+}
+
+.hvordan-tema-3-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-style: italic;
+  color: #ffffff;
+  text-align: left;
+  margin: 0 0 40px;
+}
+
+.hvordan-tema-3-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #ffffff;
+  max-width: 60ch;
+  margin-bottom: 24px;
+}
+
+.research-tema-3 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.research-tema-3-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.research-tema-3-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-style: italic;
+  color: #4f0c28;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.research-tema-3-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.research-tema-3-col p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #4f0c28;
+  max-width: 55ch;
+  margin: 0;
+}
+
+.design-tema-3 {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+}
+
+.design-tema-3-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.design-tema-3-tekst {
+  max-width: 40ch;
+}
+
+.design-tema-3-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-style: italic;
+  color: #ffffff;
+  margin: 0 0 30px;
+}
+
+.design-tema-3-tekst p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.design-tema-3-inner img {
+  max-width: 520px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hvad-tema-3 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.hvad-tema-3-inner {
+  max-width: 70ch;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hvad-tema-3-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-style: italic;
+  font-size: 42px;
+  color: #4f0c28;
+  margin-bottom: 30px;
+}
+
+.hvad-tema-3-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 18px;
+}
+
+.mere3-nysgerrig {
+  background-color: #4f0c28;
+  padding: 90px 20px 110px;
+}
+
+.mere3-nysgerrig-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.mere3-nysgerrig-heading {
+  font-family: "Bodoni Moda", serif;
+  font-style: italic;
+  font-size: 44px;
+  color: #ffffff;
+  margin-bottom: 35px;
+}
+
+.mere-btn3 {
+  display: inline-block;
+  padding: 12px 55px;
+
+  border-radius: 999px;
+  border: 3px solid #b6b8ff;
+  background-color: #4f0c28;
+
+  font-family: "Bodoni Moda", serif;
+  font-size: 22px;
+  font-style: italic;
+  color: #b6b8ff;
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+.mere-btn3:hover {
+  background-color: #c7d4ff;
+  color: #4f0c28;
+}
+
+@media (max-width: 800px) {
+  .intro-tema3 {
+    padding: 60px 20px 70px;
+  }
+
+  .intro-tema3-h1 {
+    font-size: 2.3rem;
+    margin-bottom: 30px;
+  }
+
+  .intro-tema3-inner p {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .formål-tema-3 {
+    padding: 60px 20px 70px;
+  }
+
+  .formål-tema-3-h1 {
+    font-size: 30px;
+  }
+
+  .formål-tema-3-inner p {
+    font-size: 18px;
+  }
+
+  .tema3-opgave {
+    padding: 60px 20px 80px;
+  }
+
+  .link-tema3-btn {
+    font-size: 18px;
+    padding: 10px 36px;
+  }
+
+  .emnesite-tema-3-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .emne-tema-3-col p {
+    max-width: 100%;
+    font-size: 18px;
+  }
+
+  .emnesite-tema-3-heading {
+    font-size: 32px;
+  }
+
+  .hvordan {
+    padding: 60px 20px 70px;
+  }
+
+  .hvordan-tema-3-h1 {
+    font-size: 32px;
+  }
+
+  .hvordan-tema-3-inner p {
+    font-size: 18px;
+    max-width: 100%;
+  }
+
+  .design-tema-3 {
+    padding: 60px 20px 70px;
+  }
+
+  .design-tema-3-inner {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .design-tema-3-h1 {
+    font-size: 32px;
+  }
+
+  .design-tema-3-tekst p {
+    font-size: 18px;
+  }
+
+  .design-tema-3-inner img {
+    max-width: 100%;
+  }
+
+  .mere3-nysgerrig-heading {
+    font-size: 34px;
+  }
+  .mere-btn3 {
+    font-size: 18px;
+    padding: 10px 40px;
+  }
+}

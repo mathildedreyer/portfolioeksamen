@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tema 1 – Intro-ugen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ballet&family=Bodoni+Moda:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/tema1.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="img/logo.svg" alt="Mit logo" />
+        </a>
+
+        <button class="menu-btn">☰</button>
+
+        <nav class="main-menu">
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="ommig.html">Om mig</a></li>
+            <li><a href="førstesemester.html">Første semester</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="mellemrubrik"></section>
+
+      <section class="intro-tema1">
+        <div class="intro-tema1-inner">
+          <h1 class="intro-tema1-h1">
+            <span class="ballet">I</span><span class="bodoni">ntro-ugen</span>
+          </h1>
+
+          <p>
+            Her startede min rejse som multimediedesigner – også kendt som ugen,
+            hvor jeg så professionel ud, mens jeg googlede det meste.
+          </p>
+
+          <p>
+            Introugen bød på velkomst, nye mennesker og mine første forsøg med
+            både Figma og videoredigering i grupper.
+          </p>
+
+          <p>
+            Kort sagt: her trådte jeg ind i den digitale liga… og jeg er ikke
+            gået fra den igen!
+          </p>
+        </div>
+      </section>
+
+      <section class="what-did-we-do">
+        <div class="what-did-we-do-inner">
+          <h1 class="what-did-we-do-h1">
+            <span class="bodoni">What did</span><span class="ballet">W</span>
+            <span class="bodoni">e do?</span>
+          </h1>
+
+          <p>
+            Introugen var min allerførste uge på Multimediedesign – fyldt med
+            “hej!”, nye ansigter og et lille kig ind i den digitale verden, jeg
+            nu er en del af.
+          </p>
+
+          <p>
+            Og ja… der var også lidt velkomst-stemning og “hvor finder jeg
+            kantinen?” energi
+          </p>
+        </div>
+      </section>
+
+      <section class="første-opgave">
+        <div class="første-opgave-inner">
+          <div class="første-opgave-tekst">
+            <h1 class="første-opgave-h1">Første opgave</h1>
+
+            <p>
+              Som en del af introugen arbejdede vi også i grupper med at klippe
+              og redigere vores egen introfilm.
+            </p>
+
+            <p>
+              Her fik vi lov til at lege et lille filmhold – med alt fra
+              “instruktør-energi” til “hvordan var det nu, man gemmer?” –
+              samtidig med, at vi blev introduceret til grundlæggende
+              videoredigering og samarbejde i praksis.
+            </p>
+          </div>
+
+          <img
+            src="img/tema1billede.svg"
+            alt="Kamera med billede fra introugen"
+            class="første-opgave-img"
+          />
+        </div>
+      </section>
+
+      <section class="figma">
+        <div class="figma-inner">
+          <div class="figma-tekst">
+            <h1 class="figma-h1">Figma</h1>
+
+            <p>
+              Udover videoredigering blev vi også introduceret til Figma. Her
+              lavede vi præsentationskort i grupper – så vi både lærte værktøjet
+              at kende og fik lov til at lege små designere
+            </p>
+          </div>
+
+          <img src="img/tema1figma.svg" alt="Figma kort" class="figma-img" />
+        </div>
+      </section>
+
+      <section class="lært-tema1">
+        <div class="lært-tema1-inner">
+          <h1 class="lært-tema1-heading">Hvad har jeg så lært?</h1>
+          <p>
+            Introugen gav mig mine første (lidt klodsede, men meget
+            entusiastiske) skridt ind i digitalt design, videoredigering og
+            teamwork.
+          </p>
+
+          <p>
+            Nu ved jeg endelig lidt mere om, hvad multimediedesign går ud på og
+            jeg er kun lige begyndt.
+          </p>
+
+          <p>Klar til at se, hvad jeg fandt på i næste projekt?</p>
+
+          <a href="førstesemester.html" class="tema-btn">Projekter</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <h1 class="footer-heading">Tak for at læse med!</h1>
+        <p>M: madr0003@stud.ek.dk</p>
+        <p>T: 60 38 34 48</p>
+      </div>
+    </footer>
+
+    <script>
+      // Burger-menu
+      const btn = document.querySelector(".menu-btn");
+      const menu = document.querySelector(".main-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("open");
+      });
+
+      // Accordion
+      const accordionHeaders = document.querySelectorAll(".accordion-header");
+
+      accordionHeaders.forEach((header) => {
+        header.addEventListener("click", () => {
+          const accordion = header.parentElement;
+          accordion.classList.toggle("open");
+        });
+      });
+    </script>
+  </body>
+</html>

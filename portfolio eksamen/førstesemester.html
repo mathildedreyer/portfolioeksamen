@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>første semester</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/førstesemester.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Ballet&display=swap"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="img/logo.svg" alt="Mit logo" />
+        </a>
+
+        <button class="menu-btn">☰</button>
+
+        <nav class="main-menu">
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="ommig.html">Om mig</a></li>
+            <li><a href="førstesemester.html">Første semester</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="mellemrubrik"></section>
+
+      <section class="semester">
+        <div class="semester-inner">
+          <h1 class="semester-heading">Det var 1. Semester</h1>
+
+          <p>
+            Okay - nu bliver det spændende. Her får du et overblik over mine fem
+            projekter fra 1. semester.
+          </p>
+
+          <p>
+            Pænt sorteret i mapper (for struktur kan vi godt lide), med en skøn
+            blanding af kaos, panik og kreativitet, der heldigvis endte med at
+            give lidt mening.
+          </p>
+
+          <p>
+            Så er det bare at vælge den mappe med det tema, du føler dig mest
+            fristet af - jeg lover, der er underholdning i dem alle
+          </p>
+        </div>
+      </section>
+      <section class="mellemrubrik"></section>
+
+      <section class="tema-liste">
+        <article class="tema-blok">
+          <div class="tema-heading-wrap">
+            <h2 class="tema-heading">Intougen</h2>
+          </div>
+
+          <div class="tema-folder-wrap">
+            <a href="tema1.html" class="tema-link">
+              <img src="img/tema1.svg" alt="Mappe for T1" class="tema-folder" />
+            </a>
+          </div>
+        </article>
+
+        <article class="tema-blok">
+          <div class="tema-heading-wrap">
+            <h2 class="tema-heading">Grundlæggende Web</h2>
+          </div>
+
+          <div class="tema-folder-wrap">
+            <a href="tema2.html" class="tema-link">
+              <img src="img/tema2.svg" alt="Mappe for T2" class="tema-folder" />
+            </a>
+          </div>
+        </article>
+
+        <article class="tema-blok">
+          <div class="tema-heading-wrap">
+            <h2 class="tema-heading">Grundlæggende UX/UI</h2>
+          </div>
+
+          <div class="tema-folder-wrap">
+            <a href="tema3.html" class="tema-link">
+              <img src="img/tema3.svg" alt="Mappe for T3" class="tema-folder" />
+            </a>
+          </div>
+        </article>
+
+        <article class="tema-blok">
+          <div class="tema-heading-wrap">
+            <h2 class="tema-heading">
+              Grundlæggende Brugergrænsefladeudvikling
+            </h2>
+          </div>
+
+          <div class="tema-folder-wrap">
+            <a href="tema4.html" class="tema-link">
+              <img src="img/tema4.svg" alt="Mappe for T4" class="tema-folder" />
+            </a>
+          </div>
+        </article>
+
+        <article class="tema-blok">
+          <div class="tema-heading-wrap">
+            <h2 class="tema-heading">Grundlæggende Indhold</h2>
+          </div>
+
+          <div class="tema-folder-wrap">
+            <a href="tema5.html" class="tema-link">
+              <img src="img/tema5.svg" alt="Mappe for T5" class="tema-folder" />
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="footer-tema-4">
+      <div class="footer-inner-tema-4">
+        <h1 class="footer-heading-tema-4">Tak for at læse med!</h1>
+        <p>M: madr0003@stud.ek.dk</p>
+        <p>T: 60 38 34 48</p>
+      </div>
+    </footer>
+    <script>
+      // Burger-menu
+      const btn = document.querySelector(".menu-btn");
+      const menu = document.querySelector(".main-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("open");
+      });
+
+      // Accordion
+      const accordionHeaders = document.querySelectorAll(".accordion-header");
+
+      accordionHeaders.forEach((header) => {
+        header.addEventListener("click", () => {
+          const accordion = header.parentElement;
+          accordion.classList.toggle("open");
+        });
+      });
+    </script>
+  </body>
+</html>

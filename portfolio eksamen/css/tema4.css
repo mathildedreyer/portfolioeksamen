@@ -1,0 +1,471 @@
+.intro-tema4 {
+  background-color: #dee6ff;
+  padding: 90px 20px 100px;
+}
+
+.intro-tema4-inner {
+  max-width: 950px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-tema4-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #4f0c28;
+  margin-bottom: 35px;
+}
+
+.intro-tema4-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin: 0 auto 22px;
+  max-width: 50ch;
+}
+
+.formål-tema-4 {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+}
+
+.formål-tema-4-inner {
+  max-width: 70ch;
+  text-align: left;
+}
+
+.formål-tema-4-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 38px;
+  font-style: italic;
+  color: #ffffff;
+  margin: 0 0 30px;
+}
+
+.formål-tema-4-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.emergency {
+  background-color: #dee6ff;
+  padding: 80px 20px 100px;
+}
+
+.emergency-opgave {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.emergency-opgave-inner {
+  max-width: 55ch;
+}
+
+.emergency-opgave-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 42px;
+  font-style: italic;
+  color: #4f0c28;
+  margin-bottom: 25px;
+}
+
+.emergency-opgave-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  margin-bottom: 16px;
+}
+
+.emergency-opgave img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 10px;
+}
+
+.hvordan-tema-4 {
+  background-color: #4f0c28;
+  padding: 90px 20px 110px;
+}
+
+.hvordan-tema-4-inner {
+  max-width: 1100px;
+  text-align: left;
+}
+
+.hvordan-tema-4-heading {
+  font-family: "Bodoni Moda", serif;
+  font-size: 40px;
+  font-style: italic;
+  color: #ffffff;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.hvordan-tema-4-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.hvordan-tema-4-col p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #ffffff;
+  max-width: 50ch;
+  margin: 0;
+}
+
+.tema4-opgave {
+  background-color: #dee6ff;
+  padding: 80px 20px 100px;
+}
+
+.tema4-opgave-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tema4-opgave-inner img {
+  max-width: 650px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 40px;
+}
+
+.link-tema4-btn {
+  display: inline-block;
+  padding: 10px 40px;
+  border-radius: 999px;
+  border: 2px solid #4f0c28;
+  background-color: transparent;
+
+  font-family: "Bodoni Moda", serif;
+  font-style: italic;
+  font-size: 18px;
+  color: #4f0c28;
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.link-tema4-btn:hover {
+  background-color: #4f0c28;
+}
+
+.oh-tema-4 {
+  background-color: #4f0c28;
+  padding: 100px 20px;
+  color: #ffffff;
+}
+
+.oh-tema-4-inner {
+  max-width: 900px;
+  text-align: left;
+}
+
+.oh-tema-4-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-style: italic;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.oh-tema-4-inner p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  max-width: 60ch;
+}
+
+.variabler {
+  background-color: #dee6ff;
+  padding: 90px 20px 100px;
+}
+
+.variabler-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.variabler-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 48px;
+  font-style: italic;
+  text-align: center;
+  color: #4f0c28;
+  margin-bottom: 25px;
+}
+
+.variabler-intro {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  max-width: 60ch;
+  margin: 0 auto 24px;
+}
+
+.variabler-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 32px;
+}
+
+.variabler-box {
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: "Bodoni Moda", serif;
+  color: #4f0c28;
+}
+
+.variabler-box h2 {
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+
+.variabler-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.variabler-grid ul,
+.variabler-grid p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.variabler-grid ul {
+  padding-left: 20px;
+}
+
+.variabler-grid li {
+  margin-bottom: 4px;
+}
+
+.betingelser {
+  background-color: #4f0c28;
+  padding: 80px 20px 90px;
+}
+
+.betingelser-intro {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.betingelser-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 46px;
+  font-style: italic;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+.betingelser-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.betingelser-tekst p,
+.betingelser-tekst h2 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #ffffff;
+  max-width: 60ch;
+}
+
+.betingelser-tekst h2 {
+  font-size: 24px;
+  margin-top: 18px;
+}
+
+.betingelser-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+.hvad-tema-4 {
+  background-color: #dee6ff;
+  padding: 80px 20px 90px;
+}
+
+.hvad-tema-4-inner {
+  max-width: 1000px;
+  text-align: left;
+}
+
+/* overskrift */
+.hvad-tema-4-h1 {
+  font-family: "Bodoni Moda", serif;
+  font-style: italic;
+  font-size: 42px;
+  color: #4f0c28;
+  margin-bottom: 35px;
+}
+
+.hvad-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.hvad-grid p {
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #4f0c28;
+  max-width: 60ch;
+}
+
+.mere4-nysgerrig {
+  background-color: #4f0c28;
+  padding: 90px 20px 110px;
+}
+
+.mere4-nysgerrig-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.mere4-nysgerrig-heading {
+  font-family: "Bodoni Moda", serif;
+  font-style: italic;
+  font-size: 44px;
+  color: #ffffff;
+  margin-bottom: 35px;
+}
+
+.mere-btn4 {
+  display: inline-block;
+  padding: 12px 55px;
+  border-radius: 999px;
+  border: 3px solid #dee6ff;
+  background-color: #4f0c28;
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #dee6ff;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.mere-btn4:hover {
+  background-color: #dee6ff;
+  color: #4f0c28;
+}
+
+@media (max-width: 800px) {
+  .intro-tema4-h1 {
+    font-size: 34px;
+  }
+
+  .intro-tema4-inner p {
+    font-size: 19px;
+  }
+
+  .formål-tema-4 {
+    padding: 60px 20px 70px;
+  }
+
+  .formål-tema-4-h1 {
+    font-size: 30px;
+  }
+
+  .formål-tema-4-inner p {
+    font-size: 18px;
+  }
+
+  .emergency-opgave {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: left;
+  }
+
+  .emergency-opgave img {
+    margin: 0 auto;
+  }
+
+  .emergency-opgave-h1 {
+    font-size: 32px;
+  }
+
+  .emergency-opgave-inner p {
+    font-size: 18px;
+  }
+
+  .hvordan-tema-4-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hvordan-tema-4-heading {
+    font-size: 32px;
+  }
+
+  .hvordan-tema-4-col p {
+    font-size: 18px;
+  }
+
+  .tema4-opgave {
+    padding: 60px 20px 80px;
+  }
+
+  .tema4-opgave-inner img {
+    max-width: 500px;
+    margin-bottom: 30px;
+  }
+
+  .link-tema4-btn {
+    font-size: 17px;
+  }
+
+  .betingelser-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .betingelser-img {
+    margin-top: 10px;
+  }
+
+  .hvad-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .variabler-h1 {
+    font-size: 36px;
+  }
+
+  .variabler-intro,
+  .variabler-grid ul,
+  .variabler-grid p {
+    font-size: 18px;
+  }
+
+  .variabler-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}

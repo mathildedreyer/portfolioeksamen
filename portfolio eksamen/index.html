@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Portfolio</title>
+
+    <!--- CSS ---->
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Ballet&display=swap"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="img/logo.svg" alt="Mit logo" />
+        </a>
+
+        <button class="menu-btn">☰</button>
+
+        <nav class="main-menu">
+          <ul>
+            <li><a href="forside.html">Forside</a></li>
+            <li><a href="ommig.html">Om mig</a></li>
+            <li><a href="førstesemester.html">Første semester</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img src="img/herobillede2.png" alt="mit hero billede" />
+
+      <div class="hero-text">
+        <p class="mixed-text">
+          <span class="ballet">L</span><span class="bodoni">ær mig at </span
+          ><span class="ballet">K</span><span class="bodoni">ende</span>
+        </p>
+
+        <img src="img/pilned2.svg" alt="Pil ned" class="arrow" />
+      </div>
+    </section>
+
+    <section class="mellemrubrik"></section>
+
+    <section class="velkommen">
+      <div class="velkommen-tekst">
+        <h1 class="ballet-heading">Velkommen</h1>
+        <h2 class="bodoni-heading-to">Til min portfolio</h2>
+        <p>
+          Her kan du se, hvordan jeg arbejder med design, kreativitet og
+          digitale løsninger på mit første semester som multimediedesigner.
+        </p>
+        <p>
+          Projekterne viser både mine idéer, min udvikling - og en snert af min
+          personlighed.
+        </p>
+        <p>God fornøjelse</p>
+      </div>
+    </section>
+
+    <section class="mellemrubrik"></section>
+    <section class="foldvidere">
+      <div class="foldvidere-tekst">
+        <h1 class="bodoni-heading-to">Fold videre</h1>
+        <h2 class="foldvidere-undertekst">der er mere at opdage</h2>
+      </div>
+
+      <div class="accordion-list">
+        <div class="accordion">
+          <button class="accordion-header">
+            <span>Hvem er jeg?</span>
+            <span class="accordion-plus">+</span>
+          </button>
+
+          <div class="accordion-content">
+            <div class="om-mig-intro">
+              <p>Skal vi lige mødes rigtigt?</p>
+
+              <p>På “Om mig” sitet kan du lære mig bedre at kende.</p>
+
+              <p>
+                Bare mig. <br />
+                Og lidt design. <br />Deal?
+              </p>
+            </div>
+
+            <a href="ommig.html" class="accordion-btn"> Gå til Om mig </a>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <button class="accordion-header">
+            <span>Første semester</span>
+            <span class="accordion-plus">+</span>
+          </button>
+
+          <div class="accordion-content">
+            <p>
+              Her kan du dykke ned i de projekter, jeg har arbejdet med på
+              første semester.
+            </p>
+
+            <a href="førstesemester.html" class="accordion-btn">
+              Gå til projekter
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-inner">
+        <h1 class="footer-heading">Tak for at læse med!</h1>
+        <p>M: madr0003@stud.ek.dk</p>
+        <p>T: 60 38 34 48</p>
+      </div>
+    </footer>
+    <script>
+      // Burger-menu
+      const btn = document.querySelector(".menu-btn");
+      const menu = document.querySelector(".main-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("open");
+      });
+
+      // Accordion
+      const accordionHeaders = document.querySelectorAll(".accordion-header");
+
+      accordionHeaders.forEach((header) => {
+        header.addEventListener("click", () => {
+          const accordion = header.parentElement;
+          accordion.classList.toggle("open");
+        });
+      });
+    </script>
+  </body>
+</html>
